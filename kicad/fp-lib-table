@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RL7023-USB")(type "KiCad")(uri "${KIPRJMOD}/RL7023-USB.pretty")(options "")(descr ""))
+)
